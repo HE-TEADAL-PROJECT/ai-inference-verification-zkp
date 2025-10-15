@@ -1,0 +1,7 @@
+numpy
+notebook
+ezkl==13.0.1
+onnx
+onnxruntime
+web3
+py-solc-x

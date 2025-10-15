@@ -1,0 +1,14 @@
+genesis-file="/config/besu/gasFreeGenesis.json"
+data-path="/var/lib/besu"
+rpc-ws-enabled=true
+rpc-http-enabled=true
+rpc-http-host="0.0.0.0"
+rpc-http-cors-origins=["all"]
+rpc-http-api=["ETH","NET","IBFT","WEB3","TXPOOL","TRACE"]
+host-allowlist=["*"]
+min-gas-price=0
+miner-enabled=true
+miner-coinbase="0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266"
+revert-reason-enabled=true
+network="dev"
+# logging="DEBUG"

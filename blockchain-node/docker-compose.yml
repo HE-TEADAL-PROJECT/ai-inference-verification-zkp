@@ -1,0 +1,15 @@
+version: '3.8'
+
+services:
+  besuGasFree:
+    image: hyperledger/besu:24.8.0
+    container_name: besu-node-inference-demo
+    command: [ "--config-file=/config/besu/besu-config.toml" ]
+    ports:
+      - 8545:8545
+      - 8546:8546
+    volumes:
+      - ./gasfree-config.toml:/config/besu/besu-config.toml
+      - ./volumes:/var/lib/besu
+      - ./cliqueGasFree.json:/config/besu/gasFreeGenesis.json
+      - ./validatorKey:/var/lib/besu/key

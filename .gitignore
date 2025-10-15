@@ -1,0 +1,14 @@
+.venv
+settings/*
+settings/.gitkeep
+cache
+evm-verifier/src/*
+evm-verifier/verifier-address.txt
+evm-verifier/verifier-abi.json
+!evm-verifier/src/.gitkeep
+proof/*
+!proof/.gitkeep
+blockchain-node/volumes/*
+model/input_data.json
+model/compiled-model.ezkl
+.ipynb_checkpoints/demo-checkpoint.ipynb
