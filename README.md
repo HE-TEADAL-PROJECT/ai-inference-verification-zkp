@@ -1,6 +1,6 @@
 # AI Inference Verification with Blockchain and Zero-Knowledge Proofs
 
-A Jupyter notebook demo showcasing the concepts presented in the paper **Building Trustworthy AI Systems: AI Inference Verification with Blockchain and Zero-Knowledge Proofs.**
+A Jupyter notebook demo showcasing the concepts presented in the paper **[Building Trustworthy AI Systems: AI Inference Verification with Blockchain and Zero-Knowledge Proofs.](https://ieeexplore.ieee.org/document/10732140)**
 
 This project demonstrates how Zero-Knowledge Proofs (ZKPs) and blockchain can be combined to build trustworthy AI inference pipelines, ensuring that model predictions are correct without revealing private model parameters or input data.
 
